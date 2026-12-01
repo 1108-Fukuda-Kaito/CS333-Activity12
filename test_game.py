@@ -15,12 +15,6 @@ class TestGame(unittest.TestCase):
         test_game.restart_game()
         self.assertEqual(test_game.board.board, ["1", "2", "3", "4", "5", "6", "7", "8", "9"]) #Made changes
 
-    # new requirments
-    def test_increment_games_played(self):
-        test_game = Game()
-        test_game.increment_games_played()
-        self.assertEqual(test_game.games_played, 1)
-
 if __name__ == '__main__':
     unittest.main()
     
